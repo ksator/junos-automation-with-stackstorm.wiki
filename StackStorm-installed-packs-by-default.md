@@ -59,7 +59,7 @@ $ sudo st2 pack get linux
   
 # Execute actions from a pack using StackStorm CLI
 
-To het help with an action, run this command: 
+To get help with an action, run this command: 
 
 ```
 $ sudo st2 run core.local -h
