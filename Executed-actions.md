@@ -1,6 +1,4 @@
-# Executed actions
-
-## Get the list of the 50 most recent action executions
+# Get the list of the 50 most recent action executions
 ```
 $ sudo st2 execution list
 +----------------------------+------------------+--------------+--------------------------+--------------------------+--------------------------+
@@ -16,7 +14,8 @@ $ sudo st2 execution list
 |                            |                  |              |                          | 18:15:18 UTC             | 18:15:25 UTC             |
 +----------------------------+------------------+--------------+--------------------------+--------------------------+--------------------------+
 ```
-## Get information about an executed action: 
+
+# Get information about an executed action: 
 ```
 $ sudo st2 execution get 5915fa85a374d80940a8c67f
 id: 5915fa85a374d80940a8c67f
